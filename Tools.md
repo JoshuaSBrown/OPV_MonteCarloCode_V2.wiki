@@ -1,0 +1,1 @@
+Here we will discuss what the Tools folder contains. It contains a script to determine the percolation pathways that exist from one of the output files generated from running a simulation. It will take a path file and look through it and determine the sites that are relevant to each charges propagation through the system and output them in a .perc file.  
